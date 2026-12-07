@@ -2,10 +2,17 @@
 
 # Immich Recompress
 
-> **🇷🇺 Установка на Windows 10 / 11 в 1 клик (AMD AMF + JPEG XL + Waitress):**
-> 1. Скачайте [**`install-windows.bat`**](https://githubusercontent.com) (правой кнопкой → *«Сохранить ссылку как…»*) и запустите его **от имени администратора**.
-> 2. Укажите `IMMICH_URL` и `IMMICH_API_KEY` в файле `C:\Tools\immich-recompress\.env`.
-> 3. Запускайте программу через `C:\Tools\immich-recompress\start.bat` (`http://127.0.0.1:5050`).
+### 🪟 Установка на Windows 10 / 11 в 1 клик (AMD AMF + JPEG XL + Waitress)
+
+1. Скачайте [`install-windows.bat`](install-windows.bat) (правой кнопкой → *«Сохранить ссылку как…»*) и запустите его **от имени администратора**.
+2. Укажите `IMMICH_URL` и `IMMICH_API_KEY` в файле `C:\Tools\immich-recompress\.env`.
+3. Запускайте программу через `C:\Tools\immich-recompress\start.bat` (`http://127.0.0.1:5050`).
+
+### 🪟 One-Click Windows 10 / 11 Setup (AMD AMF + JPEG XL + Waitress)
+
+1. Download [`install-windows.bat`](install-windows.bat) (right-click → *Save link as…*) and run it **as Administrator**.
+2. Set `IMMICH_URL` and `IMMICH_API_KEY` in `C:\Tools\immich-recompress\.env`.
+3. Launch the app via `C:\Tools\immich-recompress\start.bat` (`http://127.0.0.1:5050`).
 
 Find the large videos and photos in your [Immich](https://immich.app/) library,
 **recompress** them and replace the originals after you have reviewed the result.
