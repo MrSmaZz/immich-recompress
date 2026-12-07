@@ -1,21 +1,22 @@
 <img src="frontend/public/logo.svg" alt="Immich Recompress logo" width="72" />
 
-# Immich Recompress
-
 ### 🪟 Установка на Windows 10 / 11 в 1 клик (AMD AMF + JPEG XL + Waitress)
 
 1. Скачайте [`install-windows.bat`](install-windows.bat) (правой кнопкой → *«Сохранить ссылку как…»*) и запустите его **от имени администратора**.
 2. Укажите `IMMICH_URL` и `IMMICH_API_KEY` в файле `C:\Tools\immich-recompress\.env`.
 3. Запускайте программу через `C:\Tools\immich-recompress\start.bat` (`http://127.0.0.1:5050`).
+4. **Рекомендации для AMD Radeon (RX 6000 / 7000 / 9000):**
+   - Для **видео** используйте **`HEVC (AMD VCE)`** или **`AV1 (AMD VCE)`** и ставьте **не более `1–2` параллельных заданий** (в GPU AMD установлено 2 аппаратных блока кодирования VCN; запуск 4–8 видеопотоков одновременно может привести к зависанию сессии драйвера).
+   - Для **фото (JPEG XL)** можно смело ставить **`4–8` параллельных заданий** (кодирование идёт на CPU).
 
 ### 🪟 One-Click Windows 10 / 11 Setup (AMD AMF + JPEG XL + Waitress)
 
 1. Download [`install-windows.bat`](install-windows.bat) (right-click → *Save link as…*) and run it **as Administrator**.
 2. Set `IMMICH_URL` and `IMMICH_API_KEY` in `C:\Tools\immich-recompress\.env`.
 3. Launch the app via `C:\Tools\immich-recompress\start.bat` (`http://127.0.0.1:5050`).
-
-Find the large videos and photos in your [Immich](https://immich.app/) library,
-**recompress** them and replace the originals after you have reviewed the result.
+4. **Recommended settings for AMD Radeon (RX 6000 / 7000 / 9000):**
+   - For **videos**, choose **`HEVC (AMD VCE)`** or **`AV1 (AMD VCE)`** and set **Concurrent jobs to `1–2`** (AMD GPUs have 2 hardware VCN engines; spawning 4–8 simultaneous 4K encode sessions can stall driver initialization).
+   - For **photos (JPEG XL)**, you can safely use **`4–8` concurrent jobs** (CPU-bound).
 
 <p align="center">
   <img src="screenshots/immich-recompress-demo.gif" alt="Immich Recompress workflow: select media, watch a video in the detail panel, encode it, and review the result" width="100%" />
